@@ -1,0 +1,96 @@
+Ubuntu WSL1 | GnuCOBOL 3.2.0 | bash run-tests.sh && ./build/crsmain < TESTDATA/DEMO.txt | Exit 0
+<command-line>: warning: ‘_FORTIFY_SOURCE’ redefined
+<command-line>: note: this is the location of the previous definition
+<command-line>: warning: ‘_FORTIFY_SOURCE’ redefined
+<command-line>: note: this is the location of the previous definition
+<command-line>: warning: ‘_FORTIFY_SOURCE’ redefined
+<command-line>: note: this is the location of the previous definition
+<command-line>: warning: ‘_FORTIFY_SOURCE’ redefined
+<command-line>: note: this is the location of the previous definition
+PASS 001 Available capacity
+PASS 002 Full capacity and FIFO
+PASS 003 Full capacity and FIFO
+PASS 004 Full capacity and FIFO
+PASS 005 Full capacity and FIFO
+PASS 006 Full capacity and FIFO
+PASS 007 Full capacity and FIFO
+PASS 008 Full capacity and FIFO
+PASS 009 Full capacity and FIFO
+PASS 010 Full capacity and FIFO
+PASS 011 Duplicate requests
+PASS 012 Duplicate requests
+PASS 013 Duplicate requests
+PASS 014 Duplicate requests
+PASS 015 Duplicate requests
+PASS 016 Duplicate requests
+PASS 017 Duplicate requests
+PASS 018 Duplicate requests
+PASS 019 Duplicate requests
+PASS 020 Prerequisite failure
+PASS 021 Prerequisite failure
+PASS 022 Prerequisite failure
+PASS 023 Prerequisite failure
+PASS 024 Prerequisite failure
+PASS 025 Prerequisite failure
+PASS 026 Prerequisite failure
+PASS 027 Skip and retain ineligible
+PASS 028 Skip and retain ineligible
+PASS 029 Skip and retain ineligible
+PASS 030 Skip and retain ineligible
+PASS 031 Skip and retain ineligible
+PASS 032 Skip and retain ineligible
+PASS 033 Skip and retain ineligible
+PASS 034 Skip and retain ineligible
+PASS 035 Skip and retain ineligible
+PASS 036 Skip and retain ineligible
+PASS 037 Skip and retain ineligible
+PASS 038 Invalid and repeated drops
+PASS 039 Invalid and repeated drops
+PASS 040 Invalid and repeated drops
+PASS 041 Invalid and repeated drops
+PASS 042 Invalid and repeated drops
+PASS 043 Invalid requests
+PASS 044 Invalid requests
+PASS 045 Invalid requests
+PASS 046 Invalid requests
+PASS 047 Invalid requests
+PASS 048 Invalid requests
+PASS 049 Invalid requests
+TOTAL CHECKS: 049
+FAILED CHECKS: 000
+CLI sample comparison: PASS
+STATUS comparison: PASS
+ENROLLED L01
+ENROLLED L02
+ENROLLED L03
+ENROLLED L04
+ENROLLED L05
+WAITLISTED L06
+COURSE REGISTRATION STATUS
+Total seats: 05  Occupied: 05  Available: 00
+ENROLLED STUDENTS
+L01
+L02
+L03
+L04
+L05
+WAITLISTED STUDENTS
+Position  Student  Eligible
+01        L06      Y
+PROMOTED STUDENTS (CURRENT SESSION)
+(none)
+DROPPED L01
+PROMOTED L06
+COURSE REGISTRATION STATUS
+Total seats: 05  Occupied: 05  Available: 00
+ENROLLED STUDENTS
+L02
+L03
+L04
+L05
+L06
+WAITLISTED STUDENTS
+Position  Student  Eligible
+(none)
+PROMOTED STUDENTS (CURRENT SESSION)
+L06
